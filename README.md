@@ -352,3 +352,16 @@ MIT License
 ---
 
 **版本**：v1.0.0
+
+## 开源与验证
+
+### 本地复现
+
+- `pip install -r requirements-evals.txt`
+- `python evals/rag_eval_baseline.py`
+
+持续集成配置见本仓库 Actions 页。
+
+### 适用边界
+
+离线评测基线为固定风险题集与程序断言，可复现但不构成统计意义上的效果评估；未落地重排与混合召回。
